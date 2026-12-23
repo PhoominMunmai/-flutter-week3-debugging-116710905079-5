@@ -1,7 +1,7 @@
 # Week 3 — Flutter UI Debug Report
 
 **Student ID: 116710905079-5**  
-**Repository URL:**  
+**Repository URL: https://github.com/PhoominMunmai/-flutter-week3-debugging-116710905079-5.git**  
 **AI assistance used? Yes, because even though I’m not great with grammar, it can fix the snytax errors.** 
 
 > Save this file as `DEBUG_REPORT.md` in your public repository.
